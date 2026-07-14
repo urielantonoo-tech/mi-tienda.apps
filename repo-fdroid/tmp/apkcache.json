@@ -1,0 +1,55 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "app-debug.apk": {
+    "hash": "2fab77ca950bff694b0a510699cde01ef035f6f42892e6280c9e7e486da4ce7d",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "com.example.marsphotos.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {
+      "160": "res/mipmap-mdpi-v4/ic_launcher.png",
+      "240": "res/mipmap-hdpi-v4/ic_launcher.png",
+      "320": "res/mipmap-xhdpi-v4/ic_launcher.png",
+      "480": "res/mipmap-xxhdpi-v4/ic_launcher.png",
+      "640": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+      "-1": "res/mipmap-mdpi-v4/ic_launcher.png"
+    },
+    "icons": {
+      "640": "com.example.marsphotos.1.png",
+      "480": "com.example.marsphotos.1.png",
+      "320": "com.example.marsphotos.1.png",
+      "240": "com.example.marsphotos.1.png",
+      "160": "com.example.marsphotos.1.png",
+      "0": "com.example.marsphotos.1.png"
+    },
+    "antiFeatures": {},
+    "packageName": "com.example.marsphotos",
+    "versionCode": 1,
+    "name": "Mars Photos",
+    "versionName": "1.0",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "945b185210f212e24b631b730c929c45",
+    "signer": "5036da4589f632ccea778b3a236736c30f22c5dabbec39f6fe273f147faf5cfb",
+    "size": 10733403,
+    "apkName": "app-debug.apk",
+    "icon": "com.example.marsphotos.1.png",
+    "added": 1784062717.06352
+  }
+}

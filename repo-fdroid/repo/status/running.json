@@ -1,0 +1,8 @@
+{
+  "commandLine": [
+    "/home/ur1iel/fdroid-env/bin/fdroid update",
+    "--create-key"
+  ],
+  "startTimestamp": 1784084328000,
+  "subcommand": "update"
+}
